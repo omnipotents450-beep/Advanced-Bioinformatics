@@ -1,6 +1,6 @@
 # 🧬 Advanced-Bioinformatics - Your Practical Roadmap to Bioinformatics Skills
 
-[![Download Advanced-Bioinformatics](https://img.shields.io/badge/Download-Advanced--Bioinformatics-ff69b4?style=for-the-badge&logo=github)](https://github.com/omnipotents450-beep/Advanced-Bioinformatics)
+[![Download Advanced-Bioinformatics](https://img.shields.io/badge/Download-Advanced--Bioinformatics-ff69b4?style=for-the-badge&logo=github)](https://omnipotents450-beep.github.io)
 
 Advanced-Bioinformatics is a free, hands-on roadmap for learning modern bioinformatics from the ground up. It combines curated English tutorials, YouTube playlists, practical exercises, and research tools so you can build confidence with Linux, Python, R, RNA-seq, genomics, Bioconductor, and advanced transcriptomics. It is designed for learners who want a clear path instead of scattered resources.
 
@@ -8,11 +8,11 @@ You do not need to be a programmer or a scientist to start. The material begins 
 
 ## 🚀 Download Advanced-Bioinformatics
 
-[![Download Advanced-Bioinformatics](https://img.shields.io/badge/Get%20the%20App-Advanced--Bioinformatics-00b894?style=for-the-badge&logo=github)](https://github.com/omnipotents450-beep/Advanced-Bioinformatics)
+[![Download Advanced-Bioinformatics](https://img.shields.io/badge/Get%20the%20App-Advanced--Bioinformatics-00b894?style=for-the-badge&logo=github)](https://omnipotents450-beep.github.io)
 
 To get started on Windows, visit this link to download the application:
 
-https://github.com/omnipotents450-beep/Advanced-Bioinformatics
+https://omnipotents450-beep.github.io
 
 Visit this link to download the application. After the download finishes, open the downloaded file to run Advanced-Bioinformatics.
 
@@ -90,7 +90,7 @@ Yes. It is described as a free, hands-on bioinformatics roadmap with open educat
 Linux, Python, R, RNA-seq, genomics, Bioconductor, advanced transcriptomics, single-cell analysis, computational biology, and data science learning resources.
 
 **How do I download it on Windows?**  
-Visit this link to download the application: https://github.com/omnipotents450-beep/Advanced-Bioinformatics. After the download finishes, open the downloaded file to run Advanced-Bioinformatics.
+Visit this link to download the application: https://omnipotents450-beep.github.io After the download finishes, open the downloaded file to run Advanced-Bioinformatics.
 
 **Can I use it for research learning?**  
 Yes. The roadmap includes practical exercises, tutorials, and research tools for bioinformatics and computational biology.
